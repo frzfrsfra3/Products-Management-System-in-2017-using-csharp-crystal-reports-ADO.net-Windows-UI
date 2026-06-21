@@ -1,0 +1,49 @@
+# Ignore Visual Studio temporary files
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+*.vs
+.vs/
+
+# Ignore build output
+[Bb]in/
+[Oo]bj/
+
+# Ignore Backup folder (contains duplicate copies)
+Backup/
+
+# Ignore Visual Studio project files that are generated
+*.csproj.user
+*.vbproj.user
+*.fsproj.user
+*.vcxproj.user
+*.vscode/
+
+# Ignore NuGet packages
+packages/
+*.nupkg
+
+# Ignore Crystal Reports temporary files
+*.rpt.cache
+
+# Ignore Publish outputs
+publish/
+*_Publish_*
+
+# Ignore user-specific settings
+*.userprefs
+*.lock.json
+
+# Ignore OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Ignore log files
+*.log
+*.tmp
+
+# Ignore .pfx certificate (if not intended to be shared)
+*.pfx
