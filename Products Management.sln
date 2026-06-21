@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Products Management", "Products Management\Products Management.csproj", "{04B0DE98-E274-453F-9B05-C82EA58CFBDF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{04B0DE98-E274-453F-9B05-C82EA58CFBDF}.Debug|x86.ActiveCfg = Debug|x86
+		{04B0DE98-E274-453F-9B05-C82EA58CFBDF}.Debug|x86.Build.0 = Debug|x86
+		{04B0DE98-E274-453F-9B05-C82EA58CFBDF}.Release|x86.ActiveCfg = Release|x86
+		{04B0DE98-E274-453F-9B05-C82EA58CFBDF}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
